@@ -1,0 +1,16 @@
+{
+  "name": "Deutsch bis B1",
+  "short_name": "Deutsch",
+  "description": "Belajar bahasa Jerman dari nol sampai B1, jadwal mengikuti shift kerja.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ECEFEA",
+  "theme_color": "#256A60",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
